@@ -5,8 +5,10 @@
 </picture>
 
 **Full Stack Developer**
-  
-I've been diving deep into technology since age 16, working as a full stack developer. My main focus is on backend, where I build systems and apply my knowledge.
+
+I've been diving deep into technology since age 16, working as a Full Stack Developer with a strong focus on Backend, Software Architecture, and Data. 
+
+I am available for new projects, partnerships or just a good conversation about technology!
 
 
 ### Skills
